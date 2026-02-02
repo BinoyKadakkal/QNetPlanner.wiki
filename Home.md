@@ -1,5 +1,5 @@
 
-![icon.png](uploads/c8563b8bee073251b3cd1f67499ddce6/icon.png){width="100" height="100"}
+![icon.png](https://raw.githubusercontent.com/BinoyKadakkal/QNetPlanner/refs/heads/main/icon.png)
 
 ---
 
@@ -17,7 +17,7 @@ Use the links below to navigate the documentation:
 
 :blue_book: **General Information**
 
-* [About QNetPlanner](https://gitlab.com/binoy194/QNetPlanner/-/wikis/Home/About-QNetPlanner)
+* [About QNetPlanner](https://github.com/BinoyKadakkal/QNetPlanner/wiki/About-QNetPlanner)
 
   Overview of the plugin’s purpose, scope, and design philosophy.
 * [Installation](https://gitlab.com/binoy194/QNetPlanner/-/wikis/Home/Installation)
