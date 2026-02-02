@@ -20,7 +20,7 @@ Use the links below to navigate the documentation:
 * [About QNetPlanner](https://github.com/BinoyKadakkal/QNetPlanner/wiki/About-QNetPlanner)
 
   Overview of the plugin’s purpose, scope, and design philosophy.
-* [Installation](https://gitlab.com/binoy194/QNetPlanner/-/wikis/Home/Installation)
+* [Installation](https://github.com/BinoyKadakkal/QNetPlanner/wiki/Installation)
 
   System requirements and step-by-step installation instructions.
 * [Plugin Interface Overview](https://gitlab.com/binoy194/QNetPlanner/-/wikis/Home/Plugin-Interface-Overview)
