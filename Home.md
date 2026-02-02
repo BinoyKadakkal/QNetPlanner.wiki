@@ -77,4 +77,4 @@ These pages provide a smooth introduction to both the practical and conceptual a
 ## License and Project Status
 
 QNetPlanner is released under the **GNU General Public License v3 (GPLv3)** and is actively maintained.\
-Contributions, feedback, and issue reports are welcome through the GitLab repository.
+Contributions, feedback, and issue reports are welcome through the GitHub repository.
