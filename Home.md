@@ -23,7 +23,7 @@ Use the links below to navigate the documentation:
 * [Installation](https://github.com/BinoyKadakkal/QNetPlanner/wiki/Installation)
 
   System requirements and step-by-step installation instructions.
-* [Plugin Interface Overview](https://gitlab.com/binoy194/QNetPlanner/-/wikis/Home/Plugin-Interface-Overview)
+* [Plugin Interface Overview](https://github.com/BinoyKadakkal/QNetPlanner/wiki/Plugin-Interface-Overview)
 
   Explanation of the QNetPlanner user interface and configuration options.
 
@@ -31,10 +31,10 @@ Use the links below to navigate the documentation:
 
 :compass: **Usage & Workflow**
 
-* [Usage Guide and Example Workflow](https://gitlab.com/binoy194/QNetPlanner/-/wikis/Home/Step-by-Step-Usage-Guide)
+* [Usage Guide and Example Workflow](https://github.com/BinoyKadakkal/QNetPlanner/wiki/Usage-Guide-and-Example-Workflow)
 
   Detailed guidance on preparing data, configuring constraints, running analyses, and interpreting results.
-* [How QNetPlanner Works](https://gitlab.com/binoy194/QNetPlanner/-/wikis/Home/How-QNetPlanner-Works)
+* [How QNetPlanner Works](https://github.com/BinoyKadakkal/QNetPlanner/wiki/How-QNetPlanner-Works)
 
   Conceptual explanation of the processing pipeline from input layers to optimisation results.
 
@@ -42,13 +42,13 @@ Use the links below to navigate the documentation:
 
 :gear: **Technical Details**
 
-* [Algorithms & Assumptions](https://gitlab.com/binoy194/QNetPlanner/-/wikis/Home/Algorithms-and-Assumptions)
+* [Algorithms & Assumptions](https://github.com/BinoyKadakkal/QNetPlanner/wiki/Algorithms-and-Assumptions)
 
   Description of the viewshed computation, optimisation model, and design assumptions.
-* [Common Errors & Fixes](https://gitlab.com/binoy194/QNetPlanner/-/wikis/Home/Common-Errors-and-Fixes)
+* [Common Errors & Fixes](https://github.com/BinoyKadakkal/QNetPlanner/wiki/Common-Errors-and-Fixes)
 
   Known issues, diagnostic messages, and recommended resolutions.
-* [FAQ](https://gitlab.com/binoy194/QNetPlanner/-/wikis/Home/FAQ)
+* [FAQ](https://github.com/BinoyKadakkal/QNetPlanner/wiki/FAQ)
 
   Frequently asked questions related to data preparation, performance, and interpretation.
 
@@ -56,7 +56,7 @@ Use the links below to navigate the documentation:
 
 :handshake: **Development & Contribution**
 
-* [Contributing](https://gitlab.com/binoy194/QNetPlanner/-/wikis/Home/Contributing)
+* [Contributing](https://github.com/BinoyKadakkal/QNetPlanner/wiki/Contributing)
 
   Guidelines for contributing code, documentation, and enhancements to the project.
 
