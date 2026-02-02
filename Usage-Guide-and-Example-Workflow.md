@@ -11,7 +11,7 @@ This example demonstrates a full planning workflow to identify an **optimal subs
 
 The datasets are distributed with the QNetPlanner repository for demonstration and testing.
 
-**Archive:** [`Sample_Data.zip`](https://gitlab.com/binoy194/QNetPlanner/-/blob/main/Sample%20Data/Sample_Data.zip?ref_type=heads)
+**Archive:** [`Sample_Data.zip`](https://github.com/BinoyKadakkal/QNetPlanner/blob/main/Sample%20Data/Sample_Data.zip)
 
 **Included layers:**
 
